@@ -1,0 +1,14 @@
+<div class="product">
+  <img src="https://picsum.photos/seed/Redmi-Note-14/800/800" alt="Redmi Note 14">
+  <div class="info">
+    <h3>Redmi Note 14</h3>
+    <div class="prices">
+      <span class="price">10,500 ћдне</span>
+      <span class="old-price">12,000 ћдне</span>
+    </div>
+    <button class="btn" 
+      onclick="window.open('https://wa.me/201117642428?text=г—Ќ»«° Џ«н“ Redmi Note 14', '_blank')">
+      «Ўб» «б¬д Џ»— ж« ”«»
+    </button>
+  </div>
+</div>

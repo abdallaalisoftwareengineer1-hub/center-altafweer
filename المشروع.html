@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سنتر التوفير - جميع المنتجات</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Cairo',sans-serif;}
+body{background:linear-gradient(135deg,#f1f5f9,#e0f2fe,#fef9c3);color:#1e293b;}
+header{text-align:center;padding:25px;background:white;box-shadow:0 5px 25px rgba(0,0,0,.08);}
+.logo-box{display:flex;align-items:center;justify-content:center;gap:18px;}
+.logo-img{width:80px;border-radius:18px;animation:float 3s infinite ease-in-out;}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.logo-text h1{font-size:2.2rem;}
+.logo-text span{color:#16a34a;font-weight:bold;}
+.products{display:flex;flex-direction:column;gap:25px;max-width:900px;margin:40px auto;padding:20px;}
+.product{background:white;display:flex;align-items:center;gap:20px;border-radius:20px;padding:15px;box-shadow:0 10px 30px rgba(0,0,0,.07);position:relative;overflow:hidden;transition:.3s;}
+.product::before{content:"";position:absolute;top:0;left:-100%;width:60%;height:100%;background:linear-gradient(120deg,transparent,rgba(255,255,255,.7),transparent);transition:.8s;}
+.product:hover::before{left:120%;}
+.product:hover{transform:translateY(-6px);}
+.product img{width:160px;height:160px;object-fit:contain;background:#f8fafc;border-radius:12px;padding:10px;}
+.info{flex:1;}
+.price{color:#16a34a;font-size:1.3rem;font-weight:bold;}
+.old-price{text-decoration:line-through;color:#ef4444;margin-left:10px;}
+.btn{margin-top:10px;padding:10px 20px;border:none;border-radius:40px;background:#25d366;color:white;font-weight:bold;cursor:pointer;}
+.whatsapp-float{position:fixed;bottom:20px;left:20px;width:60px;height:60px;background:#25d366;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;color:white;text-decoration:none;animation:pulse 1.8s infinite;}
+@keyframes pulse{0%{transform:scale(1)}50%{transform:scale(1.12)}100%{transform:scale(1)}}
+footer{text-align:center;padding:20px;background:white;margin-top:40px;}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo-box">
+    <img src="images/logo.png" class="logo-img">
+    <div class="logo-text">
+      <h1>سنتر التوفير</h1>
+      <span>إدارة: عبدالله علي</span>
+      <span>📞 01117642428</span>
+    </div>
+  </div>
+</header>
+
+<div class="products">
+
+<!-- ======= 30 منتج ======= -->
+
+<div class="product">
+  <img src="images/SAMSUNG           A17.jpg">
+  <div class="info">
+    <h3>SAMSUNG   A17         8-256</h3>
+    <span class="old-price">10500</span><br><span class="price">9700 جنيه</span><br>
+    <button class="btn" onclick="order('SAMSUNG A17   8-256')">اطلب الآن</button>
+  </div>
+</div>
+
+<div class="product">
+  <img src="images/SAMSUNG           A17.jpg">
+  <div class="info">
+    <h3>SAMSUNG  A17   6-128</h3>
+    <span class="old-price">8500</span><br><span class="price">7900 جنيه</span><br>
+    <button class="btn" onclick="order('SAMSUNG  A17   6-128')">اطلب الآن</button>
+  </div>
+</div>
+
+<div class="product">
+  <img src="images/SAMSUNG           A07.jpg">
+  <div class="info">
+    <h3>SAMSUNG  A07    6-128</h3>
+    <span class="old-price">6800</span><br><span class="price">6200 جنيه</span><br>
+    <button class="btn" onclick="order('SAMSUNG A07    6-128')">اطلب الآن</button>
+  </div>
+</div>
+
+<div class="product">
+  <img src="images/SAMSUNG           A07.jpg">
+  <div class="info">
+    <h3>SAMSUNG   A07   4-128</h3>
+    <span class="old-price">6000</span><br><span class="price">5700جنيه</span><br>
+    <button class="btn" onclick="order('SAMSUNG   A07   4-128')">اطلب الآن</button>
+  </div>
+</div>
+
+<div class="product">
+  <img src="images/Honor x6c.jpg">
+  <div class="info">
+    <h3>HONOR X6C    128-6  </h3>
+    <span class="old-price">4500</span><br>span class="price">4200 جنيه</span><br>
+    <button class="btn" onclick="order('HONOR X6C   128-6  ')">اطلب الآن</button>
+  </div>
+</div>
+
+<div class="product">
+  <img src="images/Honor x6c.jpg">
+  <div class="info">
+    <h3>HONOR X6C    256-6 </h3>
+    <span class="old-price">7900</span><br><span class="price">7100 جنيه</span><br>
+    <button class="btn" onclick="order('HONOR X6C    256-6 ')">اطلب الآن</button>
+  </div>
+</div>
+
+<div class="product">
+  <img src="images/Honor x7d.jpg">
+  <div class="info">
+    <h3>HONOR X7d    256-8   5G</h3>
+    <span class="old-price">11500</span><br><span class="price">10700 جنيه</span><br>
+    <button class="btn" onclick="order('HONOR X7d    256-8   5G')">اطلب الآن</button>
+  </div>
+</div>
+
+<div class="product">
+  <img src="images/Realme c71.jpg">
+  <div class="info">
+    <h3>Realme    c71  128-4</h3>
+    <span class="old-price">6800</span><br><span class="price">6200 جنيه</span><br>
+    <button class="btn" onclick="order('Realme  c71  128-4')">اطلب الآن</button>
+  </div>
+</div>
+
+<div class="product">
+  <img src="images/Realme c71.jpg">
+  <div class="info">
+    <h3>Realme   c71  128-6</h3>
+    <span class="old-price">7000</span><br><span class="price">6500 جنيه</span><br>
+    <button class="btn" onclick="order('Realme  c71  128-6')">اطلب الآن</button>
+  </div>
+</div>
+
+<div class="product">
+  <img src="images/OPPO  reno14f.jpg">
+  <div class="info">
+    <h3>OPPO  reno14f          256 -12</h3>
+       <span class="old-price">19500</span><br><span class="price">18500 جنيه</span><br>
+    <button class="btn" onclick="order('OPPO  reno14f   256 -12')">اطلب الآن</button>
+  </div>
+</div>
+
+<!-- أضف باقي المنتجات بنفس الطريقة حتى تصبح 30 منتج -->
+
+</div>
+
+<a href="https://wa.me/201117642428" class="whatsapp-float">💬</a>
+
+<footer>
+© 2026 سنتر التوفير - عبدالله علي
+</footer>
+
+<script>
+function order(name){
+  window.open(`https://wa.me/201117642428?text=مرحبا عايز ${name}`,'_blank')
+}
+</script>
+
+</body>
+</html>
